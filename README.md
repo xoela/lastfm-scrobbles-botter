@@ -5,6 +5,8 @@
 
 Mass-inflate play counts for specific artists directly through the Last.fm API. Spotify Wrapped stays completely unaffected, scrobbles go straight to Last.fm, Spotify never sees a thing.
 
+See it in action: https://www.last.fm/user/snowbluebird513
+
 ## Features
 
 - **Track Search** -search Last.fm by track name, pick from results
